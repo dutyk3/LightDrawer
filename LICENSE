@@ -1,0 +1,26 @@
+轻屉免费使用与非商业分发许可 1.0
+LightDrawer Free Use and Noncommercial Distribution License 1.0
+
+Copyright (c) 2026 LightDrawer contributors
+
+一、许可范围
+“本软件”包括本项目中由许可人享有权利的源代码、可执行程序、文档及美术资源。
+在遵守本许可的前提下，著作权人授予任何人及组织全球性、免许可费、非独占的使用、复制、研究、修改及分发本软件的权利。未明确授予的权利由权利人保留。
+
+二、免费自用和日常办公
+个人、学校、企业和其他组织均可免费安装、使用和内部部署本软件及修改版，包括在工作电脑上整理桌面、辅助日常办公。正常使用本软件完成的工作成果及由此取得的劳动报酬不受限制。仅供自己使用或同一组织内部使用的修改无需对外发布源码。
+
+三、不得利用软件牟利
+未经相应权利人另行书面许可，不得利用本软件、修改版或其具有实质性的部分直接或间接获取商业利益，包括出售、出租、收费下载、订阅、付费解锁、强制捐款、广告变现、付费代装、付费托管、与收费产品或服务捆绑，或将其整合进商业产品或服务。不得以更名、换标、包装成其他程序或其他方式规避这些限制。第二条允许的正常使用不受本条限制。
+
+四、免费分享和修改版
+向组织外的他人提供原版或修改版时，必须同时满足以下条件。
+1. 免费提供软件，保留版权声明和本许可全文，不附加妨碍接收者依照本许可使用、修改及免费再分发的限制。
+2. 修改版必须沿用本许可，明确标注已修改及主要改动，不得冒充官方版本或暗示原作者为其背书。
+3. 分发可执行文件时，必须同时免费提供该版本的完整对应源码及必要的构建脚本和说明。可随包附送，或在同一下载页面提供直接、可用、无需付费的源码下载链接。通用系统组件和编译工具无需随附。
+
+五、其他
+本许可不授予第三方商标或第三方组件的权利。违反条款时，本许可授予违规者的权利自动终止。合法取得副本并遵守本许可的其他接收者的权利不受影响。在适用法律允许的最大范围内，本软件按现状提供，不作任何明示或默示担保，作者及贡献者不对使用或无法使用本软件所引起的损失承担责任。
+
+English summary (the Chinese terms above govern)
+Everyone may use, study, copy and modify LightDrawer for free, including ordinary work and internal deployment at companies. Internal modifications need not be published. Do not monetize the software or its derivatives, including through sales, paywalls, ads, paid installation, paid hosting or commercial bundles. Separate written permission is required for such uses. Redistribute only for free, preserve the copyright notice and this license, and apply the same terms to modified versions. Identify modifications clearly. Provide complete matching source and build instructions with binaries or by a working free download link on the same page. No warranty is provided, to the extent permitted by law. This is a custom source-available license.

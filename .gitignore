@@ -1,0 +1,15 @@
+/build/
+/dist/
+/.vs/
+/设计/
+*.user
+*.suo
+*.pdb
+*.exe
+*.lnk
+*.bak
+*.tmp
+*.pfx
+*.key
+.env*
+layout.json*
